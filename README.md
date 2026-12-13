@@ -1,1 +1,1 @@
-# anydesk-reverse-shell
+Please only use it on hardware that you personally own or have explicit authorization to access. I, the developer, am not liable for any legal action or consequences resulting from the use or misuse of this software. By using this software, you agree to these Terms of Service (TOS) and acknowledge that you are responsible for using it in a 100% legal and ethical manner.
